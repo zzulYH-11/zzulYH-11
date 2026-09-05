@@ -27,7 +27,9 @@
 ## 🏃 **Activities**
 
 - **GDG Hongik Project Track** (2026.05 - 2026.08)
-- **GDG Hongik X Hyphen 해커톤** (2025.08)
+- **GDG Hongik X Hyphen 해커톤** (2026.08)
+- **GDG Hongik Team Member (DevRel)** (2026.09~)
+- **신촌 연합 IT 창업동아리 CEOS - 24기 BE** (2026.09~)
 
 ## 📊 **Projects**
 - **[Asset Manager](https://github.com/zzulYH-11/asset-manager)** : 장기 투자자를 위한 거시 경제 기반 포트폴리오 트래커 (2026.03 - 진행 중)
