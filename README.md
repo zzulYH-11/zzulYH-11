@@ -35,7 +35,7 @@
 - **[Asset Manager](https://github.com/zzulYH-11/asset-manager)** : 장기 투자자를 위한 거시 경제 기반 포트폴리오 트래커 (2026.03 - 진행 중)
 
 - **[PlayBit](https://github.com/gdg-hongik-univ-program/6th-PlayBit-backend)** : 습관 형성을 돕는 2인 틱택토 서비스 (2026.07 - 2026.08)
-- **[채비](https://github.com/2026-hajithon/2026-team03-Chaebee-server)** : 출국 전, 필요한 여행 경험을 딱 맞는 시점에 전달해주는 서비스 (2025.08)
+- **[채비](https://github.com/2026-hajithon/2026-team03-Chaebee-server)** : 출국 전, 필요한 여행 경험을 딱 맞는 시점에 전달해주는 서비스 (2026.08)
 
 ## 💡 **Algorithm**
 
